@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<title>มายเฟรนไตเติ้ล</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+header {
+  background-color: #00146e;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+nav {
+  float: left;
+  width: 20%;
+  height: 350px; 
+  background: #f0f4f8;
+  padding: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+nav ul li {
+  margin-bottom: 12px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  cursor: pointer;
+  display: block;
+  padding: 5px;
+}
+
+nav ul li a:hover {
+  color: #4A90E2;
+  background-color: #e1e8ed;
+  border-radius: 4px;
+}
+
+
+.content-wrapper {
+  float: left;
+  width: 80%;
+}
+
+article {
+  float: left;
+  padding: 20px;
+  width: 68.75%; /* ปรับสัดส่วนให้เข้ากับ wrapper 80% */
+  background-color: #f9f9f9;
+  height: 350px; 
+  text-align: center;
+}
+
+.friend-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #4A90E2;
+}
+
+aside {
+  float: left;
+  padding: 20px;
+  width: 31.25%; /* ปรับสัดส่วนให้เข้ากับ wrapper 80% */
+  background-color: #e1e8ed;
+  height: 350px; 
+}
+
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+footer {
+  background-color: #333;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+
+#friend-box-2, #friend-box-3 {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  nav, .content-wrapper, article, aside {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+</head>
+<body>
+
+  <header>
+    <h2>มายเฟรนไตเติ้ล</h2>
+  </header>
+
+  <section>
+    
+    <nav>
+      <h3>รายชื่อเพื่อน</h3>
+      <ul>
+        <li><a onclick="showFriend(1)">น้ำมนต์</a></li>
+        <li><a onclick="showFriend(2)">คิน</a></li>
+        <li><a onclick="showFriend(3)">ตัง</a></li>
+      </ul>
+    </nav>
+    
+    <div class="content-wrapper">
+      
+      <div id="friend-box-1">
+        <article>
+          <h1>ธาดากานต์ กันยะวงหา</h1>
+          <p>เข้ากับคนอื่นได้ดี คนรอบตัวไว้ใจ ชอบเล่นกีฬา</p>
+     <img src="1111.jpg" alt="รูปธาดากานต์" width="300" height="150">
+
+        </article>
+        <aside>
+          <h3>ข้อมูลเพิ่มเติม</h3>
+          <p><strong><p style="font-size:100px">&#9917;</p></strong></p>
+        </aside>
+      </div>
+
+      <div id="friend-box-2">
+        <article>
+          <h1>ไทคราษฎ์ ชีแก้ว</h1>
+          <p>มีความเป็นผู้นำสูง ตั้งใจเรียน</p>
+      <img src="คิน11.jpg" alt="ไทคราษฏ์"width="300" height="150">
+
+        </article>
+        <aside>
+          <h3>ข้อมูลเพิ่มเติม</h3>
+          <p><strong><span style='font-size:100px;'>&#127774;</span></strong>
+        </aside>
+      </div>
+
+      <div id="friend-box-3">
+        <article>
+          <img class="friend-img" src="ตังเม.jpg" alt="รูปณัฐวัฒน์">
+          <h1>ณัฐวัฒน์ แกมนิรัตน์</h1>
+          <p>สนุกเฮฮา เป็นสีสันของกลุ่มเพื่อน</p>
+        </article>
+        <aside>
+          <h3>ข้อมูลเพิ่มเติม</h3>
+          <p><strong><span style='font-size:100px;'>&#128175;</span></strong></p>
+        </aside>
+      </div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    <p>ไตเติ้ล&copy; 2026</p>
+  </footer>
+
+  <script>
+    function showFriend(friendNumber) {
+
+      document.getElementById('friend-box-1').style.display = 'none';
+      document.getElementById('friend-box-2').style.display = 'none';
+      document.getElementById('friend-box-3').style.display = 'none';
+      
+
+      document.getElementById('friend-box-' + friendNumber).style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
